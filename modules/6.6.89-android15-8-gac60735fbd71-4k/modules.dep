@@ -1,0 +1,267 @@
+mali_kbase_mt6899_r49.ko: mtk_sec_heap.ko tmem_ffa.ko gz_tz_system.ko gz_ipc_mod.ko gz_trusty_mod.ko ged.ko thermal_interface.ko mtk_gpu_qos.ko mtk_qos.ko sspm_v3.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+mtk-cam-isp8.ko: mtk_ccuv.ko ccd_rpmsg.ko mtk_sec_heap.ko tmem_ffa.ko gz_tz_system.ko gz_ipc_mod.ko gz_trusty_mod.ko
+mtk_hcp_isp8.ko:
+millet_pkg.ko: millet_core.ko
+mtk_cg_peak_power_throttling.ko: mtk_peak_power_budget.ko mtk_battery_oc_throttling.ko mtk_low_battery_throttling.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_gpu_hal.ko
+sec.ko:
+mcupm.ko: mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko
+unionpower.ko:
+atf_logger.ko:
+mtk_gpu_hal.ko:
+mtk-sp-spk-amp.ko: snd-soc-audiodsp-common.ko audio_ipi.ko
+mtk-lpm.ko:
+clk-dbg-mt6899.ko:
+cpuqos_v3.ko:
+migt.ko: mtk_core_ctl.ko mtk_cpu_power_throttling.ko scheduler.ko cpuqos_v3.ko powerhal_cpu_ctrl.ko mtk_ioctl_powerhal.ko cpudvfs.ko cpufreq_sugov_ext.ko metis.ko mi_schedule.ko mtk_battery_oc_throttling.ko mtk_low_battery_throttling.ko thermal_interface.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+mtk-lpm-dbg-common-v2.ko: mtk-lpm.ko
+mtk_battery_oc_throttling.ko:
+mtk_c2ps.ko: c2ps_perf_ioctl.ko scheduler.ko cpuqos_v3.ko powerhal_cpu_ctrl.ko mtk_ioctl_powerhal.ko cpudvfs.ko cpufreq_sugov_ext.ko metis.ko mi_schedule.ko thermal_interface.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+mtk_perf_common.ko: cpufreq_sugov_ext.ko metis.ko mi_schedule.ko thermal_interface.ko mtk_qos.ko sspm_v3.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+dw9781d.ko: hf_manager.ko
+board_temp.ko:
+slbc_mt6899.ko: sspm_v3.ko
+met_scmi_api.ko: met.ko
+matt.ko:
+mtk_imgsys_v4l2.ko:
+mtk-ssc-dbg-v2.ko: mtk-ssc.ko
+nt38771_touch_goya.ko: xiaomi_touch_goya.ko
+c2ps_perf_ioctl.ko:
+mtk_game.ko: mtk_fpsgo.ko mtk_cm_mgr.ko mtk_cm_ipi.ko mtk_perf_ioctl_magt.ko mtk_perf_ioctl.ko scheduler.ko cpuqos_v3.ko powerhal_cpu_ctrl.ko mtk_ioctl_powerhal.ko cpudvfs.ko cpufreq_sugov_ext.ko metis.ko mi_schedule.ko ged.ko thermal_interface.ko mtk_gpu_qos.ko mtk_qos.ko sspm_v3.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+mtk-pwm.ko:
+fpsgo.ko: mtk_fpsgo.ko mtk_cm_mgr.ko mtk_cm_ipi.ko mtk_perf_ioctl_magt.ko mtk_perf_ioctl.ko scheduler.ko cpuqos_v3.ko powerhal_cpu_ctrl.ko mtk_ioctl_powerhal.ko cpudvfs.ko cpufreq_sugov_ext.ko metis.ko mi_schedule.ko ged.ko thermal_interface.ko mtk_gpu_qos.ko mtk_qos.ko sspm_v3.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+snd-soc-mt6368.ko: mt6368-accdet.ko
+sub_vcm.ko:
+richtek_spm_cls.ko: mtk-sp-spk-amp.ko snd-soc-audiodsp-common.ko audio_ipi.ko
+thermal-generic-adc.ko:
+charger_cooling.ko:
+mtk_heap_debug.ko: mtk_sec_heap.ko tmem_ffa.ko gz_tz_system.ko gz_ipc_mod.ko gz_trusty_mod.ko
+scene_swappiness.ko:
+eas_ext.ko: scheduler.ko cpuqos_v3.ko powerhal_cpu_ctrl.ko mtk_ioctl_powerhal.ko cpudvfs.ko cpufreq_sugov_ext.ko metis.ko mi_schedule.ko thermal_interface.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+wl2866d2.ko:
+camera_af_media.ko:
+mtk-lpm-plat-v2.ko: mtk-lpm-dbg-common-v2.ko mtk-lpm.ko
+mtk_peak_power_budget.ko: mtk_battery_oc_throttling.ko mtk_low_battery_throttling.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko
+cpufreq_sugov_ext.ko: metis.ko mi_schedule.ko thermal_interface.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+mtk_cpu_power_throttling.ko: mtk_battery_oc_throttling.ko mtk_low_battery_throttling.ko
+mtk_perf_ioctl_magt.ko:
+perf_helper.ko:
+cpudvfs.ko: cpufreq_sugov_ext.ko metis.ko mi_schedule.ko thermal_interface.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+usb_logger.ko: usb_offload.ko snd-soc-mtk-common.ko ccci_md_all.ko ccci_auxadc.ko ccci_util_lib.ko ccmni.ko rps_perf.ko mtk-scp-ultra.ko snd-soc-audiodsp-common.ko audio_ipi.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko
+soc_temp_lvts.ko: thermal_interface.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+sapu.ko: mtk_sec_heap.ko tmem_ffa.ko gz_tz_system.ko gz_ipc_mod.ko gz_trusty_mod.ko
+ccmni.ko: rps_perf.ko
+jpeg-driver.ko:
+ccci_util_lib.ko:
+snd-soc-mt6899-afe.ko: elliptic-ultrasound.ko snd-soc-mtk-scp-ultra.ko mtk-sp-spk-amp.ko scp.ko snd-soc-mtk-common.ko ccci_md_all.ko ccci_auxadc.ko ccci_util_lib.ko ccmni.ko rps_perf.ko mtk-scp-ultra.ko snd-soc-audiodsp-common.ko audio_ipi.ko mtk_peak_power_budget.ko mtk_battery_oc_throttling.ko mtk_low_battery_throttling.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko
+xiaomi_touch_goya.ko:
+mtk-vow.ko: scp.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko
+mtk_gpu_qos.ko: mtk_qos.ko sspm_v3.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+scheduler_ext.ko:
+mtk_tinysys_ipi.ko: mtk_rpmsg_mbox.ko mtk-mbox.ko
+mtk_gpufreq_mt6899.ko: mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+unfairmem.ko:
+mtk_dynamic_loading_throttling.ko:
+imgsensor_isp8.ko: imgsensor-glue_isp8.ko camera_eeprom_v4l2.ko
+wmt_chrdev_wifi_connac2.ko:
+iommu_engine.ko:
+connadp.ko: mtk_low_battery_throttling.ko
+sensorhub.ko: scp.ko hf_manager.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko
+wla-v1-dbg.ko: wla-v1.ko
+gps_pwr.ko: connadp.ko mtk_low_battery_throttling.ko
+met.ko:
+tui-common.ko:
+c2k_usb_f_via_atc.ko: c2k_usb.ko ccci_md_all.ko ccci_auxadc.ko ccci_util_lib.ko ccmni.ko rps_perf.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko
+ccci_dpmaif.ko: ccci_md_all.ko ccci_auxadc.ko ccci_util_lib.ko ccmni.ko rps_perf.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko
+ccci_ccif.ko: ccci_md_all.ko ccci_auxadc.ko ccci_util_lib.ko ccmni.ko rps_perf.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko
+mi_exception_log.ko:
+main_vcm.ko:
+rps_perf.ko:
+mtk-mmdvfs-v3-start.ko:
+mtk_core_ctl.ko: mtk_cpu_power_throttling.ko scheduler.ko cpuqos_v3.ko powerhal_cpu_ctrl.ko mtk_ioctl_powerhal.ko cpudvfs.ko cpufreq_sugov_ext.ko metis.ko mi_schedule.ko mtk_battery_oc_throttling.ko mtk_low_battery_throttling.ko thermal_interface.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+mtk_qos.ko: sspm_v3.ko
+lpm-gov-MHSP.ko:
+reboot-mode.ko:
+mtk-pm-domain-disable-unused.ko:
+mtk_mbraink_v6899.ko: mtk_mbraink_bridge.ko mtk-swpm.ko mtk_mbraink.ko mtk-vcodec-common.ko scp.ko ccci_md_all.ko ccci_auxadc.ko ccci_util_lib.ko ccmni.ko rps_perf.ko mtk-lpm-dbg-common-v2.ko mtk-lpm.ko mtk_fpsgo.ko mtk_cm_mgr.ko mtk_cm_ipi.ko mtk_perf_ioctl_magt.ko mtk_perf_ioctl.ko scheduler.ko cpuqos_v3.ko powerhal_cpu_ctrl.ko mtk_ioctl_powerhal.ko cpudvfs.ko cpufreq_sugov_ext.ko metis.ko mi_schedule.ko mtk_peak_power_budget.ko mtk_battery_oc_throttling.ko mtk_low_battery_throttling.ko ged.ko thermal_interface.ko mtk_gpu_qos.ko mtk_qos.ko sspm_v3.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+mtk_perf_ioctl.ko:
+mddp.ko: ccci_md_all.ko ccci_auxadc.ko ccci_util_lib.ko ccmni.ko rps_perf.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko
+mtk_imgsys_cmdq_isp8.ko: mtk_imgsys_v4l2.ko mtk_img_frm_sync.ko cmdq-sec-drv.ko mtk_mbraink_bridge.ko gz_tz_system.ko gz_ipc_mod.ko gz_trusty_mod.ko
+millet_hs.ko: millet_core.ko
+mtk-lpm-dbg-mt6899.ko: mtk-swpm.ko mtk-lpm-dbg-common-v2.ko mtk-lpm.ko mtk_qos.ko sspm_v3.ko
+wl2866d.ko:
+mtk_rpmsg_mbox.ko: mtk-mbox.ko
+frs.ko: mtk_fpsgo.ko mtk_cm_mgr.ko mtk_cm_ipi.ko mtk_perf_ioctl_magt.ko mtk_perf_ioctl.ko scheduler.ko cpuqos_v3.ko powerhal_cpu_ctrl.ko mtk_ioctl_powerhal.ko cpudvfs.ko cpufreq_sugov_ext.ko metis.ko mi_schedule.ko ged.ko thermal_interface.ko mtk_gpu_qos.ko mtk_qos.ko sspm_v3.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+mtk_cm_ipi.ko:
+tmem_ffa.ko: gz_tz_system.ko gz_ipc_mod.ko gz_trusty_mod.ko
+simtray.ko:
+mi_log.ko:
+pda_drv_mt6899.ko: mtk-cam-isp8.ko mtk_ccuv.ko ccd_rpmsg.ko mtk_sec_heap.ko tmem_ffa.ko gz_tz_system.ko gz_ipc_mod.ko gz_trusty_mod.ko
+vtskin_temp.ko: thermal_interface.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+cpuqos_ext.ko: cpuqos_v3.ko
+mtk-mbox.ko:
+mtk_pbm.ko: mtk_mdpm.ko mtk_dynamic_loading_throttling.ko
+vdec-fmt.ko:
+dw9781c.ko: hf_manager.ko
+fmradio_drv_connac2x.ko: conninfra.ko connadp.ko ccci_md_all.ko ccci_auxadc.ko ccci_util_lib.ko ccmni.ko rps_perf.ko mtk_low_battery_throttling.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko
+mtk_ccuv.ko:
+typec_acc.ko:
+wla-v1.ko:
+gz_virtio_mod.ko: gz_trusty_mod.ko
+main2_vcm.ko:
+mi_t1_gpio.ko:
+mtk_md_power_throttling.ko: ccci_md_all.ko ccci_auxadc.ko ccci_util_lib.ko ccmni.ko rps_perf.ko mtk_battery_oc_throttling.ko mtk_low_battery_throttling.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko
+mtk_heap_refill.ko:
+mtk_sec_heap.ko: tmem_ffa.ko gz_tz_system.ko gz_ipc_mod.ko gz_trusty_mod.ko
+mtk_cm_mgr.ko: mtk_cm_ipi.ko
+snd-soc-rt5512.ko: richtek_spm_cls.ko mtk-sp-spk-amp.ko snd-soc-audiodsp-common.ko audio_ipi.ko
+met_gpueb_api.ko: met.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko
+mtk-swpm-dbg-common-v1.ko: mtk-swpm.ko ged.ko thermal_interface.ko mtk_gpu_qos.ko mtk_qos.ko sspm_v3.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+syscon-reboot-mode.ko: reboot-mode.ko
+task_turbo_v.ko: task_turbo.ko mtk_fpsgo.ko mtk_cm_mgr.ko mtk_cm_ipi.ko mtk_perf_ioctl_magt.ko mtk_perf_ioctl.ko scheduler.ko cpuqos_v3.ko powerhal_cpu_ctrl.ko mtk_ioctl_powerhal.ko cpudvfs.ko cpufreq_sugov_ext.ko metis.ko mi_schedule.ko ged.ko thermal_interface.ko mtk_gpu_qos.ko mtk_qos.ko sspm_v3.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+mtk_gpueb.ko: mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko
+mtk-swpm-dbg-v6899.ko: mtk-swpm-dbg-common-v1.ko mtk-swpm.ko ged.ko thermal_interface.ko mtk_gpu_qos.ko mtk_qos.ko sspm_v3.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+mtk-vcodec-dec-v2.ko: mtk-vcodec-common.ko scheduler.ko cpuqos_v3.ko powerhal_cpu_ctrl.ko mtk_ioctl_powerhal.ko cpudvfs.ko cpufreq_sugov_ext.ko metis.ko mi_schedule.ko thermal_interface.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+cpu_isolate_cooling.ko: mtk_core_ctl.ko mtk_cpu_power_throttling.ko scheduler.ko cpuqos_v3.ko powerhal_cpu_ctrl.ko mtk_ioctl_powerhal.ko cpudvfs.ko cpufreq_sugov_ext.ko metis.ko mi_schedule.ko mtk_battery_oc_throttling.ko mtk_low_battery_throttling.ko thermal_interface.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+mtk_img_frm_sync.ko:
+camera_eeprom_v4l2.ko:
+pgboost.ko:
+millet_oem_cgroup.ko:
+powerhal_cpu_ctrl.ko: mtk_ioctl_powerhal.ko cpudvfs.ko cpufreq_sugov_ext.ko metis.ko mi_schedule.ko thermal_interface.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+millet_sig.ko: millet_core.ko
+mtk_mbraink_bridge.ko:
+mtk_et.ko:
+mtk_irtx_pwm.ko: mtk-pwm.ko
+gz_main_mod.ko: mtk_sec_heap.ko tmem_ffa.ko gz_tz_system.ko gz_ipc_mod.ko gz_trusty_mod.ko
+ccci_fsm_scp.ko: scp.ko ccci_md_all.ko ccci_auxadc.ko ccci_util_lib.ko ccmni.ko rps_perf.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko
+miwill.ko:
+mtk-pmic-oc-debug.ko: ccci_md_all.ko ccci_auxadc.ko ccci_util_lib.ko ccmni.ko rps_perf.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko
+c2k_usb.ko: ccci_md_all.ko ccci_auxadc.ko ccci_util_lib.ko ccmni.ko rps_perf.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko
+mtk-ips-helper.ko:
+widevine_driver.ko: mtk_sec_heap.ko tmem_ffa.ko gz_tz_system.ko gz_ipc_mod.ko gz_trusty_mod.ko
+snd-soc-audiodsp-common.ko: audio_ipi.ko
+powersave.ko:
+hbt.ko:
+mtk-ssc.ko:
+met_gpu_api.ko: met.ko mtk_gpu_hal.ko
+mali_prot_alloc_mt6899_r49.ko:
+scp.ko: mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko
+dio_dma_mapper.ko:
+si_haptic.ko:
+trace_mmstat.ko: mtk_gpu_hal.ko
+scheduler.ko: cpuqos_v3.ko powerhal_cpu_ctrl.ko mtk_ioctl_powerhal.ko cpudvfs.ko cpufreq_sugov_ext.ko metis.ko mi_schedule.ko thermal_interface.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+thermal_trace.ko: thermal_interface.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+met_sspm_api.ko: met.ko sspm_v3.ko
+met_backlight_api.ko: met.ko
+gz_ipc_mod.ko: gz_trusty_mod.ko
+pmic_temp.ko:
+gz_irq_mod.ko: gz_trusty_mod.ko
+mi_gps_pwr.ko: connadp.ko mtk_low_battery_throttling.ko
+mi_schedule.ko:
+bt_drv_6899.ko: connfem.ko conninfra.ko connadp.ko ccci_md_all.ko ccci_auxadc.ko ccci_util_lib.ko ccmni.ko rps_perf.ko mtk_low_battery_throttling.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko
+met_vcore_api.ko: met.ko
+mt6368-accdet.ko:
+metis.ko: mi_schedule.ko
+adsp-v2.ko:
+mtk_disp_sec.ko: cmdq-sec-drv.ko mtk_sec_heap.ko tmem_ffa.ko gz_tz_system.ko gz_ipc_mod.ko gz_trusty_mod.ko
+clk-disable-unused.ko:
+sspm_v3.ko:
+gz_trusty_mod.ko:
+emi-fake-eng.ko:
+miwill_mode_redudancy.ko: miwill.ko
+mtk-dvfsrc-start.ko:
+mtk-btcvsd.ko:
+minet.ko:
+mtk_ghpm_swwa.ko: mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko
+conninfra.ko: connadp.ko ccci_md_all.ko ccci_auxadc.ko ccci_util_lib.ko ccmni.ko rps_perf.ko mtk_low_battery_throttling.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko
+mtk_gpufreq_wrapper.ko: mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+met_ipi_api.ko: met.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko
+millet_core.ko:
+cmdq-sec-drv.ko: gz_tz_system.ko gz_ipc_mod.ko gz_trusty_mod.ko
+mtk_mae_isp8.ko: mtk_mae.ko cmdq-sec-drv.ko gz_tz_system.ko gz_ipc_mod.ko gz_trusty_mod.ko
+mtk-scp-vow.ko: mtk-vow.ko scp.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko
+ccci_md_all.ko: ccci_auxadc.ko ccci_util_lib.ko ccmni.ko rps_perf.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko
+mtk-composite.ko:
+mali_mgm_mt6899_r49.ko:
+hardwareinfo.ko:
+cfg80211.ko:
+mtk-swpm-cpu-dbg-v6899.ko: mtk-swpm.ko thermal_interface.ko mtk_qos.ko sspm_v3.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+snd-soc-aw882xx.ko: mtk-sp-spk-amp.ko snd-soc-audiodsp-common.ko audio_ipi.ko
+binder_gki.ko: millet_core.ko
+mtk_ioctl_touch_boost.ko:
+usb_offload.ko: snd-soc-mtk-common.ko ccci_md_all.ko ccci_auxadc.ko ccci_util_lib.ko ccmni.ko rps_perf.ko mtk-scp-ultra.ko snd-soc-audiodsp-common.ko audio_ipi.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko
+mtk-vmm-notifier.ko:
+touch_boost.ko: mtk_ioctl_touch_boost.ko
+ocp81377.ko: flashlight.ko mtk_peak_power_budget.ko mtk_battery_oc_throttling.ko mtk_low_battery_throttling.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko
+met_mcupm_api.ko: mcupm.ko met.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko
+mtk_usb_f_rndis.ko: mtk_u_ether.ko rps_perf.ko
+game.ko: mtk_game.ko mtk_fpsgo.ko mtk_cm_mgr.ko mtk_cm_ipi.ko mtk_perf_ioctl_magt.ko mtk_perf_ioctl.ko scheduler.ko cpuqos_v3.ko powerhal_cpu_ctrl.ko mtk_ioctl_powerhal.ko cpudvfs.ko cpufreq_sugov_ext.ko metis.ko mi_schedule.ko ged.ko thermal_interface.ko mtk_gpu_qos.ko mtk_qos.ko sspm_v3.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+connscp.ko: connadp.ko scp.ko mtk_low_battery_throttling.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko
+lm3644.ko: flashlight.ko mtk_peak_power_budget.ko mtk_battery_oc_throttling.ko mtk_low_battery_throttling.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko
+millet_binder.ko: binder_gki.ko millet_core.ko
+mtk_cm_mgr_mt6899.ko: mtk_cm_mgr.ko mtk_cm_ipi.ko thermal_interface.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+flashlight.ko: mtk_peak_power_budget.ko mtk_battery_oc_throttling.ko mtk_low_battery_throttling.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko
+mtk-vcodec-common.ko: scheduler.ko cpuqos_v3.ko powerhal_cpu_ctrl.ko mtk_ioctl_powerhal.ko cpudvfs.ko cpufreq_sugov_ext.ko metis.ko mi_schedule.ko thermal_interface.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+mtk_ccd_remoteproc.ko: ccd_rpmsg.ko
+mtk_low_battery_throttling.ko:
+backlight_cooling.ko:
+md_cooling_all.ko: thermal_trace.ko ccci_md_all.ko ccci_auxadc.ko ccci_util_lib.ko ccmni.ko rps_perf.ko thermal_interface.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+gps_scp.ko: connscp.ko connadp.ko scp.ko mtk_low_battery_throttling.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko
+snd-soc-mtk-common.ko: ccci_md_all.ko ccci_auxadc.ko ccci_util_lib.ko ccmni.ko rps_perf.ko mtk-scp-ultra.ko snd-soc-audiodsp-common.ko audio_ipi.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko
+binder_prio.ko:
+wlan_drv_gen4m_6899.ko: mddp.ko cfg80211.ko wmt_chrdev_wifi_connac2.ko connfem.ko conninfra.ko connadp.ko ccci_md_all.ko ccci_auxadc.ko ccci_util_lib.ko ccmni.ko rps_perf.ko mtk_low_battery_throttling.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko
+mtk_fpsgo.ko: mtk_cm_mgr.ko mtk_cm_ipi.ko mtk_perf_ioctl_magt.ko mtk_perf_ioctl.ko scheduler.ko cpuqos_v3.ko powerhal_cpu_ctrl.ko mtk_ioctl_powerhal.ko cpudvfs.ko cpufreq_sugov_ext.ko metis.ko mi_schedule.ko ged.ko thermal_interface.ko mtk_gpu_qos.ko mtk_qos.ko sspm_v3.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+wifi_cooling.ko: connadp.ko mtk_low_battery_throttling.ko
+mi_thermal_interface.ko:
+mtk-scp-ultra.ko:
+mtk_em.ko: mtk_core_ctl.ko mtk_cpu_power_throttling.ko scheduler.ko cpuqos_v3.ko powerhal_cpu_ctrl.ko mtk_ioctl_powerhal.ko cpudvfs.ko cpufreq_sugov_ext.ko metis.ko mi_schedule.ko mtk_battery_oc_throttling.ko mtk_low_battery_throttling.ko thermal_interface.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+audio_ipi.ko:
+met_gpu_adv_api.ko: met.ko mtk_gpu_hal.ko
+mtk-swpm.ko: mtk_qos.ko sspm_v3.ko
+ccci_auxadc.ko: ccci_util_lib.ko
+mtk_ioctl_powerhal.ko:
+gps_drv_dl_v051.ko: conninfra.ko connadp.ko ccci_md_all.ko ccci_auxadc.ko ccci_util_lib.ko ccmni.ko rps_perf.ko mtk_low_battery_throttling.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko
+nvmem-mt635x-efuse.ko:
+xiaomi_spi_tee.ko:
+apusys.ko: apu_top.ko mtk_peak_power_budget.ko mtk_battery_oc_throttling.ko mtk_low_battery_throttling.ko mtk_qos.ko sspm_v3.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko
+mi_mempool.ko:
+mtk_u_ether.ko: rps_perf.ko
+sla.ko:
+mtk_gpu_power_throttling.ko: mtk_battery_oc_throttling.ko mtk_low_battery_throttling.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+sgm37864.ko: flashlight.ko mtk_peak_power_budget.ko mtk_battery_oc_throttling.ko mtk_low_battery_throttling.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko
+camera_dpe_isp8.ko: mtk_img_frm_sync.ko mtk-cam-isp8.ko mtk_ccuv.ko ccd_rpmsg.ko mtk_sec_heap.ko tmem_ffa.ko gz_tz_system.ko gz_ipc_mod.ko gz_trusty_mod.ko
+spmi-mtk-mpu.ko:
+task_turbo.ko: mtk_fpsgo.ko mtk_cm_mgr.ko mtk_cm_ipi.ko mtk_perf_ioctl_magt.ko mtk_perf_ioctl.ko scheduler.ko cpuqos_v3.ko powerhal_cpu_ctrl.ko mtk_ioctl_powerhal.ko cpudvfs.ko cpufreq_sugov_ext.ko metis.ko mi_schedule.ko ged.ko thermal_interface.ko mtk_gpu_qos.ko mtk_qos.ko sspm_v3.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+thermal_interface.ko: mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+hf_manager.ko:
+mi_mem_epoll.ko:
+main4_vcm.ko:
+imgsensor-glue_isp8.ko:
+mt6899-mt6368.ko: snd-soc-mt6368.ko mt6368-accdet.ko snd-soc-mt6899-afe.ko elliptic-ultrasound.ko snd-soc-mtk-scp-ultra.ko typec_acc.ko mtk-sp-spk-amp.ko scp.ko snd-soc-mtk-common.ko ccci_md_all.ko ccci_auxadc.ko ccci_util_lib.ko ccmni.ko rps_perf.ko mtk-scp-ultra.ko snd-soc-audiodsp-common.ko audio_ipi.ko mtk_peak_power_budget.ko mtk_battery_oc_throttling.ko mtk_low_battery_throttling.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko
+cmdq-test.ko: cmdq-sec-drv.ko gz_tz_system.ko gz_ipc_mod.ko gz_trusty_mod.ko
+elliptic-ultrasound.ko: scp.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko
+iommu_test.ko:
+mtk_aov.ko: mtk-vmm-notifier.ko mtk_mae.ko cmdq-sec-drv.ko mtk-cam-isp8.ko mtk_ccuv.ko ccd_rpmsg.ko scp.ko mtk_sec_heap.ko tmem_ffa.ko gz_tz_system.ko gz_ipc_mod.ko gz_trusty_mod.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko
+ccd_rpmsg.ko:
+met_emi_api.ko: met.ko
+snd-soc-mtk-scp-ultra.ko: scp.ko mtk-scp-ultra.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko
+connfem.ko:
+gz_tz_system.ko: gz_ipc_mod.ko gz_trusty_mod.ko
+mtk_jpeg.ko:
+ged.ko: thermal_interface.ko mtk_gpu_qos.ko mtk_qos.ko sspm_v3.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+c2k_usb_f_via_modem.ko: c2k_usb.ko ccci_md_all.ko ccci_auxadc.ko ccci_util_lib.ko ccmni.ko rps_perf.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko
+mtk-vcodec-enc-v2.ko: task_turbo.ko mtk-vcodec-common.ko mtk_fpsgo.ko mtk_cm_mgr.ko mtk_cm_ipi.ko mtk_perf_ioctl_magt.ko mtk_perf_ioctl.ko scheduler.ko cpuqos_v3.ko powerhal_cpu_ctrl.ko mtk_ioctl_powerhal.ko cpudvfs.ko cpufreq_sugov_ext.ko metis.ko mi_schedule.ko mtk_sec_heap.ko tmem_ffa.ko gz_tz_system.ko gz_ipc_mod.ko gz_trusty_mod.ko ged.ko thermal_interface.ko mtk_gpu_qos.ko mtk_qos.ko sspm_v3.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+mtk_imgsys_isp8.ko: mtk_imgsys_cmdq_isp8.ko mtk_imgsys_v4l2.ko mtk_hcp_isp8.ko mtk_img_frm_sync.ko cmdq-sec-drv.ko mtk_mbraink_bridge.ko gz_tz_system.ko gz_ipc_mod.ko gz_trusty_mod.ko
+mtk_mbraink.ko: mtk-vcodec-common.ko mtk-lpm-dbg-common-v2.ko mtk-lpm.ko scheduler.ko cpuqos_v3.ko powerhal_cpu_ctrl.ko mtk_ioctl_powerhal.ko cpudvfs.ko cpufreq_sugov_ext.ko metis.ko mi_schedule.ko thermal_interface.ko mtk_gpufreq_wrapper.ko mtk_ghpm_swwa.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko mtk_gpu_hal.ko
+gz_log_mod.ko: gz_trusty_mod.ko
+mtk_mae.ko: cmdq-sec-drv.ko gz_tz_system.ko gz_ipc_mod.ko gz_trusty_mod.ko
+load_track.ko:
+mtk-soc-offload-common.ko: snd-soc-audiodsp-common.ko audio_ipi.ko
+apu_top.ko:
+pmsr_v3.ko: sspm_v3.ko
+main3_vcm.ko:
+fhctl.ko: mcupm.ko mtk_gpueb.ko mtk_tinysys_ipi.ko mtk_rpmsg_mbox.ko mtk-mbox.ko
+uload_ind.ko: load_track.ko
+mac80211.ko: cfg80211.ko
+c2k_usb_f_via_ets.ko: c2k_usb.ko ccci_md_all.ko ccci_auxadc.ko ccci_util_lib.ko ccmni.ko rps_perf.ko mtk_pbm.ko mtk_mdpm.ko mtk_dynamic_loading_throttling.ko
+mtk-ipesys-me.ko:
+mtk_mdpm.ko:
